@@ -4,3 +4,5 @@ build/
 dist/
 *.spec
 *.o
+
+*.exe
